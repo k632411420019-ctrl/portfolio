@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nguyen Thi Xuan Truc | Portfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: linear-gradient(135deg, #fef9c3, #bae6fd, #fbcfe8);
+      color: #0f172a;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      padding: 20px 40px;
+      background: linear-gradient(90deg, #facc15, #38bdf8, #f472b6);
+    }
+
+    nav a {
+      color: white;
+      margin-left: 20px;
+      text-decoration: none;
+    }
+
+    section {
+      padding: 60px 40px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h1, h2 {
+      color: #0284c7;
+    }
+
+    .hero {
+      text-align: center;
+      padding-top: 100px;
+    }
+
+    .avatar {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 20px;
+      border: 4px solid white;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+
+    .skills {
+      display: grid;
+      gap: 15px;
+    }
+
+    .skill {
+      background: rgba(255,255,255,0.7);
+      backdrop-filter: blur(6px);
+      padding: 12px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    }
+
+    .bar {
+      height: 8px;
+      background: #e2e8f0;
+      border-radius: 5px;
+      margin-top: 5px;
+    }
+
+    .progress {
+      height: 8px;
+      background: linear-gradient(90deg, #facc15, #38bdf8, #f472b6);
+      border-radius: 5px;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.75);
+      backdrop-filter: blur(8px);
+      padding: 20px;
+      border-radius: 14px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+    }
+
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div>Xuan Truc</div>
+    <div>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <img src="https://i.postimg.cc/dV1kVcLf/60cad03a8c8a02d45b9b.jpg" alt="Profile Photo" class="avatar">
+    <h1>Nguyen Thi Xuan Truc</h1>
+    <p>Second-year student in International Economics & Development</p>
+    <p>Foreign Trade University</p>
+  </section>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I am a second-year student majoring in International Economics and Development at Foreign Trade University. I have a strong interest in economic analysis, data interpretation, and understanding how different economic factors influence development.
+    <br><br>
+    During my studies, I actively explore knowledge beyond the classroom and continuously improve my skills through self-learning and practice. I am particularly interested in applying data to analyze real-world economic problems.
+    <br><br>
+    In the future, I aim to develop my career in economic analysis and data-driven decision making.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+
+    <div class="skills">
+
+      <div class="skill">Microsoft Office
+        <div class="bar"><div class="progress" style="width: 80%"></div></div>
+      </div>
+
+      <div class="skill">Teamwork
+        <div class="bar"><div class="progress" style="width: 75%"></div></div>
+      </div>
+
+      <div class="skill">English
+        <div class="bar"><div class="progress" style="width: 60%"></div></div>
+      </div>
+
+      <div class="skill">Chinese (Basic)
+        <div class="bar"><div class="progress" style="width: 40%"></div></div>
+      </div>
+
+      <div class="skill">Communication
+        <div class="bar"><div class="progress" style="width: 75%"></div></div>
+      </div>
+
+      <div class="skill">Time Management
+        <div class="bar"><div class="progress" style="width: 80%"></div></div>
+      </div>
+
+      <div class="skill">Tutoring (Math & Chemistry)
+        <div class="bar"><div class="progress" style="width: 85%"></div></div>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+
+    <div class="projects">
+
+      <div class="card">
+        <h3>Math & Chemistry Tutor</h3>
+        <p>Provided tutoring for multiple students, helping them improve academic performance and build strong foundational knowledge.</p>
+        <p>Demonstrated strong communication skills and the ability to adapt teaching methods to individual learning needs.</p>
+      </div>
+
+      <div class="card">
+        <h3>Economic Data Analysis</h3>
+        <p>Worked on analyzing economic data to understand relationships between key factors affecting economic outcomes.</p>
+        <p>Developed analytical thinking and basic data interpretation skills.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>📞 0398553580</p>
+    <p>📧 k63.2411420019@ftu.edu.vn</p>
+    <p>Facebook: Trúc Nguyễn</p>
+  </section>
+
+</body>
+</html>
